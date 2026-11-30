@@ -1,0 +1,68 @@
+{
+  "name": "Nội thất Corp",
+  "logo": "/images/logo-white.webp",
+  "menu": [
+    {
+      "label": "Trang chủ",
+      "href": "/"
+    },
+    {
+      "label": "Giới thiệu",
+      "href": "/gioi-thieu",
+      "children": [
+        {
+          "label": "Đội ngũ của chúng tôi",
+          "href": "/doi-ngu-cua-chung-toi"
+        }
+      ]
+    },
+    {
+      "label": "Thiết kế",
+      "href": "/chuyen-muc/thiet-ke",
+      "children": [
+        {
+          "label": "Học viện",
+          "href": "/chuyen-muc/thiet-ke/hoc-vien"
+        },
+        {
+          "label": "F&B bán lẻ",
+          "href": "/chuyen-muc/thiet-ke/fb-ban-le"
+        },
+        {
+          "label": "Khu phức hợp & văn phòng",
+          "href": "/chuyen-muc/thiet-ke/khu-phuc-hop-van-phong"
+        },
+        {
+          "label": "Trung tâm sức khỏe & sắc đẹp",
+          "href": "/chuyen-muc/thiet-ke/trung-tam-suc-khoe-sac-dep"
+        },
+        {
+          "label": "Căn hộ dân cư & dịch vụ",
+          "href": "/chuyen-muc/thiet-ke/can-ho-dan-cu-dich-vu"
+        }
+      ]
+    },
+    {
+      "label": "Xây dựng",
+      "href": "/chuyen-muc/xay-dung"
+    },
+    {
+      "label": "Tin tức",
+      "href": "/chuyen-muc/tin-tuc"
+    },
+    {
+      "label": "Liên hệ",
+      "href": "/lien-he"
+    }
+  ],
+  "contact": {
+    "phone": "0859571638",
+    "phoneDisplay": "0859 571 638",
+    "email": "nad.duyna@gmail.com",
+    "address": "TP. Hồ Chí Minh",
+    "map": "https://www.google.com/maps/search/?api=1&query=10.8760099%2C106.6060001",
+    "facebook": "https://www.facebook.com/Saccapabha",
+    "zalo": "https://zalo.me/0859571638"
+  },
+  "footerDescription": "Dịch vụ thiết kế website chuyên nghiệp, giao diện hiện đại, tối ưu tốc độ và chuẩn SEO giúp doanh nghiệp phát triển vượt bậc trên môi trường số."
+}
