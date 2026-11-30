@@ -1,9 +1,22 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { Footer, Header } from "@/components/sites/bdscorp/SiteChrome";
 
-export const metadata: Metadata = { title: "Nội thất Corp", description: "Thiết kế và thi công nội thất" };
+export const metadata: Metadata = {
+  title: "Nội thất Corp",
+  description: "Thiết kế và thi công nội thất",
+};
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="vi" suppressHydrationWarning><head><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"/></head><body suppressHydrationWarning className="min-h-screen bg-white font-sans text-neutral-800"><Header/><main>{children}</main><Footer/></body></html>;
+  return (
+    <html lang="vi">
+      <head>
+        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,700%7CDancing+Script:400&display=swap" />
+        {/* eslint-disable-next-line @next/next/no-css-tags -- cloned theme CSS served as-is */}
+        <link rel="stylesheet" href="/site/site.css" />
+      </head>
+      <body>
+        <script src="/demo-form.js" async />{children}</body>
+    </html>
+  );
 }
