@@ -7,3 +7,10 @@
 #main-menu.is-open { display: block !important; position: fixed; inset: 0 auto 0 0; width: 280px; z-index: 1000; background: #fff; overflow-y: auto; }
 /* Flatsome hides parallax layers until its JS runs; the clone has no parallax JS */
 [data-parallax]:not(.parallax-active), [data-parallax]:not(.parallax-active) .bg { opacity: 1 !important; }
+/* Flatsome removes the slider spinner once Flickity loads; the clone has no Flickity JS */
+.loading-spin { display: none !important; }
+.lucide-icon { display: inline-block; width: 1em; height: 1em; vertical-align: middle; }
+.breadcrumbs a:first-of-type .lucide-icon { width: 14px; height: 14px; }
+.breadcrumbs a:first-of-type::before,
+#post-list .post-item .post-meta::before,
+.single-post .single-post-date::before { content: none !important; }

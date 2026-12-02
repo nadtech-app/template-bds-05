@@ -1,0 +1,19 @@
+/* Generated: carries theme svg sizing/colour over to Font Awesome <i> icons. */
+@media (-ms-high-contrast:none){.slider-nav-circle .flickity-prev-next-button i[class*="fa-"]{font-size:36px!important;line-height:1}}
+.icon-box:hover .has-icon-bg i[class*="fa-"]{color:#fff;line-height:1}
+.has-icon-bg .icon i[class*="fa-"]{font-size:60%;line-height:1}
+.ux-relay__nav-button i[class*="fa-"]{font-size:25px;line-height:1}
+.ux-relay__nav-button:not([disabled]):hover i[class*="fa-"]{color:var(--fs-color-primary);line-height:1}
+.slider .flickity-prev-next-button:hover i[class*="fa-"]{color:var(--fs-color-primary);line-height:1}
+.slider-nav-circle .flickity-prev-next-button:hover i[class*="fa-"]{color:#fff!important;line-height:1}
+.slider-nav-light .flickity-prev-next-button i[class*="fa-"]{color:#fff;line-height:1}
+.payment-icons .payment-icon i[class*="fa-"]{font-size:20px;line-height:1}
+.dark .payment-icons .payment-icon i[class*="fa-"]{color:var(--fill);line-height:1}
+.ux-shape-divider i[class*="fa-"]{font-size:150px;line-height:1}
+.ux-shape-divider--top i[class*="fa-"]{font-size:calc(var(--divider-top-width) + 2px);line-height:1}
+.ux-shape-divider--bottom i[class*="fa-"]{font-size:calc(var(--divider-width) + 2px);line-height:1}
+.social-icons .icon>i[class*="fa-"]{font-size:1em;line-height:1}
+.social-icons a.plain.zalo>i[class*="fa-"]{font-size:1em;line-height:1}
+.social-icons a.plain.lazada i[class*="fa-"]{font-size:1.2em;line-height:1}
+.social-icons a.plain.tiki i[class*="fa-"]{font-size:1.2em;line-height:1}
+.social-icons a.plain.wechat i[class*="fa-"]{font-size:1.2em;line-height:1}
